@@ -1,2 +1,2 @@
-PyInstaller==3.5
+PyInstaller==6.15.0
 psutil
